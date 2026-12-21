@@ -13,11 +13,16 @@
   .sub { color:var(--muted); font-size:.9rem; }
   main { max-width:1000px; margin:0 auto; padding:12px 20px 40px; display:grid; gap:16px; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; }
+  .prices { display:flex; flex-wrap:wrap; gap:28px; margin-top:6px; }
   .price { font-size:2.4rem; font-weight:700; }
+  .change { font-size:.95rem; }
   .change.up { color:var(--green); } .change.down { color:var(--red); }
   .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-top:14px; }
   .stat small { color:var(--muted); display:block; } .stat b { font-size:1.05rem; }
-  canvas { width:100%; height:260px; display:block; }
+  .ranges { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
+  .ranges button { background:var(--bg); color:var(--muted); border:1px solid var(--line); border-radius:8px; padding:5px 10px; cursor:pointer; font-size:.85rem; }
+  .ranges button.active { color:var(--bg); background:var(--orange); border-color:var(--orange); font-weight:600; }
+  canvas { width:100%; height:280px; display:block; }
   .news a { color:var(--text); text-decoration:none; font-weight:600; }
   .news a:hover { color:var(--orange); }
   .news li { padding:10px 0; border-bottom:1px solid var(--line); list-style:none; }
@@ -33,21 +38,24 @@
 </header>
 <main>
   <section class="card">
-    <div class="sub">Bitcoin price (USD)</div>
-    <div class="price" id="price">...</div>
-    <div class="change" id="change"></div>
+    <div class="sub">Bitcoin price (Kraken)</div>
+    <div class="prices">
+      <div><div class="price" id="price">...</div><div class="change" id="change"></div></div>
+      <div><div class="price" id="priceEur">...</div><div class="change" id="changeEur"></div></div>
+    </div>
     <div class="stats">
+      <div class="stat"><small>24h high (USD)</small><b id="high">...</b></div>
+      <div class="stat"><small>24h low (USD)</small><b id="low">...</b></div>
       <div class="stat"><small>Market cap</small><b id="mcap">...</b></div>
-      <div class="stat"><small>24h volume</small><b id="vol">...</b></div>
-      <div class="stat"><small>24h high</small><b id="high">...</b></div>
-      <div class="stat"><small>24h low</small><b id="low">...</b></div>
       <div class="stat"><small>All-time high</small><b id="ath">...</b></div>
     </div>
   </section>
 
   <section class="card">
-    <div class="sub">Last 30 days</div>
+    <div class="sub" id="chartTitle">Price chart (USD)</div>
+    <div class="ranges" id="ranges"></div>
     <canvas id="chart"></canvas>
+    <div class="sub" id="chartSource"></div>
   </section>
 
   <section class="card news">
@@ -55,53 +63,121 @@
     <ul id="news"><li>Loading news...</li></ul>
   </section>
 </main>
-<footer>Data from CoinGecko and public news feeds. Not financial advice.</footer>
+<footer>Prices from Kraken. Market cap, all-time high and long-range charts from CoinGecko. News from public feeds. Not financial advice.</footer>
 
 <script>
-const fmt = n => '$' + Number(n).toLocaleString('en-US', {maximumFractionDigits:0});
+const usd = n => '$' + Number(n).toLocaleString('en-US', {maximumFractionDigits:0});
+const eur = n => '\u20AC' + Number(n).toLocaleString('en-US', {maximumFractionDigits:0});
 const big = n => '$' + (n/1e9).toFixed(1) + 'B';
+
+function showChange(id, last, open) {
+  const ch = (last - open) / open * 100;
+  const el = document.getElementById(id);
+  el.textContent = (ch>=0?'+':'') + ch.toFixed(2) + '% in 24h';
+  el.className = 'change ' + (ch>=0?'up':'down');
+}
 
 async function loadPrice() {
   try {
-    const r = await fetch('https://api.coingecko.com/api/v3/coins/bitcoin?localization=false&tickers=false&community_data=false&developer_data=false');
-    const d = await r.json(); const m = d.market_data;
-    document.getElementById('price').textContent = fmt(m.current_price.usd);
-    const ch = m.price_change_percentage_24h;
-    const el = document.getElementById('change');
-    el.textContent = (ch>=0?'+':'') + ch.toFixed(2) + '% in 24h';
-    el.className = 'change ' + (ch>=0?'up':'down');
-    document.getElementById('mcap').textContent = big(m.market_cap.usd);
-    document.getElementById('vol').textContent = big(m.total_volume.usd);
-    document.getElementById('high').textContent = fmt(m.high_24h.usd);
-    document.getElementById('low').textContent = fmt(m.low_24h.usd);
-    document.getElementById('ath').textContent = fmt(m.ath.usd);
+    const r = await fetch('https://api.kraken.com/0/public/Ticker?pair=XBTUSD,XBTEUR');
+    const d = (await r.json()).result;
+    const u = d.XXBTZUSD || d.XBTUSD, e = d.XXBTZEUR || d.XBTEUR;
+    document.getElementById('price').textContent = usd(u.c[0]);
+    document.getElementById('priceEur').textContent = eur(e.c[0]);
+    showChange('change', parseFloat(u.c[0]), parseFloat(u.o));
+    showChange('changeEur', parseFloat(e.c[0]), parseFloat(e.o));
+    document.getElementById('high').textContent = usd(u.h[1]);
+    document.getElementById('low').textContent = usd(u.l[1]);
     document.getElementById('updated').textContent = 'Updated ' + new Date().toLocaleString();
   } catch(e) { document.getElementById('price').textContent = 'Price unavailable'; }
 }
 
-async function loadChart() {
+async function loadExtras() {
   try {
-    const r = await fetch('https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=30');
-    const d = await r.json();
-    drawChart(d.prices.map(p => p[1]));
+    const r = await fetch('https://api.coingecko.com/api/v3/coins/bitcoin?localization=false&tickers=false&community_data=false&developer_data=false');
+    const m = (await r.json()).market_data;
+    document.getElementById('mcap').textContent = big(m.market_cap.usd);
+    document.getElementById('ath').textContent = usd(m.ath.usd);
   } catch(e) {}
 }
 
-function drawChart(vals) {
+const DAY = 86400;
+const RANGES = [
+  {label:'1H',  src:'kraken', interval:1,    secs:3600},
+  {label:'4H',  src:'kraken', interval:1,    secs:4*3600},
+  {label:'12H', src:'kraken', interval:1,    secs:12*3600},
+  {label:'1D',  src:'kraken', interval:15,   secs:DAY},
+  {label:'1W',  src:'kraken', interval:60,   secs:7*DAY},
+  {label:'1M',  src:'kraken', interval:240,  secs:30*DAY},
+  {label:'3M',  src:'kraken', interval:1440, secs:90*DAY},
+  {label:'6M',  src:'kraken', interval:1440, secs:180*DAY},
+  {label:'1Y',  src:'kraken', interval:1440, secs:365*DAY},
+  {label:'3Y',  src:'gecko',  days:1095},
+  {label:'5Y',  src:'gecko',  days:1825},
+  {label:'10Y', src:'gecko',  days:3650},
+  {label:'All', src:'gecko',  days:'max'}
+];
+let current = RANGES[5];
+let points = [];
+
+async function loadChart() {
+  const src = document.getElementById('chartSource');
+  try {
+    if (current.src === 'kraken') {
+      const since = Math.floor(Date.now()/1000) - current.secs;
+      const r = await fetch('https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=' + current.interval + '&since=' + since);
+      const res = (await r.json()).result;
+      const rows = res.XXBTZUSD || res.XBTUSD;
+      points = rows.filter(c => c[0] >= since).map(c => ({t:c[0]*1000, v:parseFloat(c[4])}));
+      src.textContent = 'Source: Kraken';
+    } else {
+      const r = await fetch('https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=' + current.days + (current.days==='max' || current.days>90 ? '&interval=daily' : ''));
+      const d = await r.json();
+      points = d.prices.map(p => ({t:p[0], v:p[1]}));
+      src.textContent = 'Source: CoinGecko (Kraken does not have this much history)';
+    }
+    drawChart();
+  } catch(e) { src.textContent = 'Chart unavailable right now. Try again in a minute.'; }
+}
+
+function buildButtons() {
+  const box = document.getElementById('ranges');
+  box.innerHTML = '';
+  RANGES.forEach(rg => {
+    const b = document.createElement('button');
+    b.textContent = rg.label;
+    if (rg === current) b.className = 'active';
+    b.onclick = () => { current = rg; buildButtons(); loadChart(); };
+    box.appendChild(b);
+  });
+}
+
+function drawChart() {
+  if (points.length < 2) return;
   const c = document.getElementById('chart');
   const dpr = window.devicePixelRatio || 1;
   const w = c.clientWidth, h = c.clientHeight;
   c.width = w*dpr; c.height = h*dpr;
   const x = c.getContext('2d'); x.scale(dpr,dpr);
-  const min = Math.min(...vals), max = Math.max(...vals), pad = 30;
-  const px = i => pad + i*(w-pad*2)/(vals.length-1);
-  const py = v => h-pad - (v-min)*(h-pad*2)/(max-min);
+  const vals = points.map(p => p.v);
+  const min = Math.min(...vals), max = Math.max(...vals), padL = 70, padR = 10, padT = 10, padB = 24;
+  const px = i => padL + i*(w-padL-padR)/(vals.length-1);
+  const py = v => h-padB - (v-min)*(h-padT-padB)/((max-min)||1);
   x.strokeStyle = '#30363d'; x.fillStyle = '#8b949e'; x.font = '11px sans-serif';
   for (let i=0;i<=4;i++) {
     const v = min + (max-min)*i/4, y = py(v);
-    x.beginPath(); x.moveTo(pad,y); x.lineTo(w-pad,y); x.stroke();
-    x.fillText(fmt(v), 4, y-3);
+    x.beginPath(); x.moveTo(padL,y); x.lineTo(w-padR,y); x.stroke();
+    x.fillText(usd(v), 4, y+4);
   }
+  const long = (points[points.length-1].t - points[0].t) > 2*86400000;
+  [0, 0.5, 1].forEach(f => {
+    const i = Math.round(f*(points.length-1));
+    const dt = new Date(points[i].t);
+    const lbl = long ? dt.toLocaleDateString() : dt.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
+    x.textAlign = f===0 ? 'left' : f===1 ? 'right' : 'center';
+    x.fillText(lbl, px(i), h-6);
+  });
+  x.textAlign = 'left';
   x.beginPath(); vals.forEach((v,i)=> i? x.lineTo(px(i),py(v)) : x.moveTo(px(i),py(v)));
   x.strokeStyle = '#f7931a'; x.lineWidth = 2; x.stroke();
 }
@@ -129,9 +205,10 @@ async function loadNews() {
   ).join('');
 }
 
-loadPrice(); loadChart(); loadNews();
-setInterval(loadPrice, 60000);
-window.addEventListener('resize', loadChart);
+buildButtons();
+loadPrice(); loadExtras(); loadChart(); loadNews();
+setInterval(loadPrice, 30000);
+window.addEventListener('resize', drawChart);
 </script>
 </body>
 </html>
