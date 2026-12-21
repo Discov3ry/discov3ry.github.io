@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitcoin Overview</title>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --muted:#8b949e; --orange:#f7931a; --green:#3fb950; --red:#f85149; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,Segoe UI,Roboto,sans-serif; line-height:1.5; }
+  header { padding:24px 20px 8px; max-width:1000px; margin:0 auto; }
+  h1 { margin:0; font-size:1.6rem; } h1 span { color:var(--orange); }
+  .sub { color:var(--muted); font-size:.9rem; }
+  main { max-width:1000px; margin:0 auto; padding:12px 20px 40px; display:grid; gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; }
+  .price { font-size:2.4rem; font-weight:700; }
+  .change.up { color:var(--green); } .change.down { color:var(--red); }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-top:14px; }
+  .stat small { color:var(--muted); display:block; } .stat b { font-size:1.05rem; }
+  canvas { width:100%; height:260px; display:block; }
+  .news a { color:var(--text); text-decoration:none; font-weight:600; }
+  .news a:hover { color:var(--orange); }
+  .news li { padding:10px 0; border-bottom:1px solid var(--line); list-style:none; }
+  .news ul { margin:0; padding:0; }
+  .news small { color:var(--muted); }
+  footer { text-align:center; color:var(--muted); font-size:.8rem; padding:20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1><span>&#8383;</span> Bitcoin Overview</h1>
+  <div class="sub" id="updated">Loading...</div>
+</header>
+<main>
+  <section class="card">
+    <div class="sub">Bitcoin price (USD)</div>
+    <div class="price" id="price">...</div>
+    <div class="change" id="change"></div>
+    <div class="stats">
+      <div class="stat"><small>Market cap</small><b id="mcap">...</b></div>
+      <div class="stat"><small>24h volume</small><b id="vol">...</b></div>
+      <div class="stat"><small>24h high</small><b id="high">...</b></div>
+      <div class="stat"><small>24h low</small><b id="low">...</b></div>
+      <div class="stat"><small>All-time high</small><b id="ath">...</b></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="sub">Last 30 days</div>
+    <canvas id="chart"></canvas>
+  </section>
+
+  <section class="card news">
+    <div class="sub">Latest Bitcoin news</div>
+    <ul id="news"><li>Loading news...</li></ul>
+  </section>
+</main>
+<footer>Data from CoinGecko and public news feeds. Not financial advice.</footer>
+
+<script>
+const fmt = n => '$' + Number(n).toLocaleString('en-US', {maximumFractionDigits:0});
+const big = n => '$' + (n/1e9).toFixed(1) + 'B';
+
+async function loadPrice() {
+  try {
+    const r = await fetch('https://api.coingecko.com/api/v3/coins/bitcoin?localization=false&tickers=false&community_data=false&developer_data=false');
+    const d = await r.json(); const m = d.market_data;
+    document.getElementById('price').textContent = fmt(m.current_price.usd);
+    const ch = m.price_change_percentage_24h;
+    const el = document.getElementById('change');
+    el.textContent = (ch>=0?'+':'') + ch.toFixed(2) + '% in 24h';
+    el.className = 'change ' + (ch>=0?'up':'down');
+    document.getElementById('mcap').textContent = big(m.market_cap.usd);
+    document.getElementById('vol').textContent = big(m.total_volume.usd);
+    document.getElementById('high').textContent = fmt(m.high_24h.usd);
+    document.getElementById('low').textContent = fmt(m.low_24h.usd);
+    document.getElementById('ath').textContent = fmt(m.ath.usd);
+    document.getElementById('updated').textContent = 'Updated ' + new Date().toLocaleString();
+  } catch(e) { document.getElementById('price').textContent = 'Price unavailable'; }
+}
+
+async function loadChart() {
+  try {
+    const r = await fetch('https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=30');
+    const d = await r.json();
+    drawChart(d.prices.map(p => p[1]));
+  } catch(e) {}
+}
+
+function drawChart(vals) {
+  const c = document.getElementById('chart');
+  const dpr = window.devicePixelRatio || 1;
+  const w = c.clientWidth, h = c.clientHeight;
+  c.width = w*dpr; c.height = h*dpr;
+  const x = c.getContext('2d'); x.scale(dpr,dpr);
+  const min = Math.min(...vals), max = Math.max(...vals), pad = 30;
+  const px = i => pad + i*(w-pad*2)/(vals.length-1);
+  const py = v => h-pad - (v-min)*(h-pad*2)/(max-min);
+  x.strokeStyle = '#30363d'; x.fillStyle = '#8b949e'; x.font = '11px sans-serif';
+  for (let i=0;i<=4;i++) {
+    const v = min + (max-min)*i/4, y = py(v);
+    x.beginPath(); x.moveTo(pad,y); x.lineTo(w-pad,y); x.stroke();
+    x.fillText(fmt(v), 4, y-3);
+  }
+  x.beginPath(); vals.forEach((v,i)=> i? x.lineTo(px(i),py(v)) : x.moveTo(px(i),py(v)));
+  x.strokeStyle = '#f7931a'; x.lineWidth = 2; x.stroke();
+}
+
+const FEEDS = [
+  {name:'CoinDesk', url:'https://www.coindesk.com/arc/outboundfeeds/rss/'},
+  {name:'Cointelegraph', url:'https://cointelegraph.com/rss/tag/bitcoin'},
+  {name:'Bitcoin Magazine', url:'https://bitcoinmagazine.com/.rss/full/'}
+];
+
+async function loadNews() {
+  const items = [];
+  for (const f of FEEDS) {
+    try {
+      const r = await fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(f.url));
+      const d = await r.json();
+      (d.items||[]).slice(0,6).forEach(i => items.push({src:f.name, title:i.title, link:i.link, date:new Date(i.pubDate.replace(' ','T')+'Z')}));
+    } catch(e) {}
+  }
+  items.sort((a,b)=> b.date - a.date);
+  const ul = document.getElementById('news');
+  if (!items.length) { ul.innerHTML = '<li>News unavailable right now.</li>'; return; }
+  ul.innerHTML = items.slice(0,15).map(i =>
+    `<li><a href="${i.link}" target="_blank" rel="noopener">${i.title}</a><br><small>${i.src} &middot; ${i.date.toLocaleDateString()}</small></li>`
+  ).join('');
+}
+
+loadPrice(); loadChart(); loadNews();
+setInterval(loadPrice, 60000);
+window.addEventListener('resize', loadChart);
+</script>
+</body>
+</html>
