@@ -22,7 +22,7 @@
   .ranges { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
   .ranges button { background:var(--bg); color:var(--muted); border:1px solid var(--line); border-radius:8px; padding:5px 10px; cursor:pointer; font-size:.85rem; }
   .ranges button.active { color:var(--bg); background:var(--orange); border-color:var(--orange); font-weight:600; }
-  canvas { width:100%; height:280px; display:block; }
+  canvas { width:100%; height:300px; display:block; }
   .news a { color:var(--text); text-decoration:none; font-weight:600; }
   .news a:hover { color:var(--orange); }
   .news li { padding:10px 0; border-bottom:1px solid var(--line); list-style:none; }
@@ -118,7 +118,8 @@ const RANGES = [
   {label:'All', src:'gecko',  days:'max'}
 ];
 let current = RANGES[5];
-let points = [];
+let candles = [];
+let line = [];
 
 async function loadChart() {
   const src = document.getElementById('chartSource');
@@ -128,13 +129,15 @@ async function loadChart() {
       const r = await fetch('https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=' + current.interval + '&since=' + since);
       const res = (await r.json()).result;
       const rows = res.XXBTZUSD || res.XBTUSD;
-      points = rows.filter(c => c[0] >= since).map(c => ({t:c[0]*1000, v:parseFloat(c[4])}));
-      src.textContent = 'Source: Kraken';
+      candles = rows.filter(c => c[0] >= since).map(c => ({t:c[0]*1000, o:parseFloat(c[1]), h:parseFloat(c[2]), l:parseFloat(c[3]), c:parseFloat(c[4])}));
+      line = [];
+      src.textContent = 'Candlesticks from Kraken';
     } else {
       const r = await fetch('https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=' + current.days + (current.days==='max' || current.days>90 ? '&interval=daily' : ''));
       const d = await r.json();
-      points = d.prices.map(p => ({t:p[0], v:p[1]}));
-      src.textContent = 'Source: CoinGecko (Kraken does not have this much history)';
+      line = d.prices.map(p => ({t:p[0], v:p[1]}));
+      candles = [];
+      src.textContent = 'Line chart from CoinGecko (Kraken does not have this much history)';
     }
     drawChart();
   } catch(e) { src.textContent = 'Chart unavailable right now. Try again in a minute.'; }
@@ -153,33 +156,51 @@ function buildButtons() {
 }
 
 function drawChart() {
-  if (points.length < 2) return;
+  const isCandle = candles.length > 1;
+  const data = isCandle ? candles : line;
+  if (data.length < 2) return;
   const c = document.getElementById('chart');
   const dpr = window.devicePixelRatio || 1;
   const w = c.clientWidth, h = c.clientHeight;
   c.width = w*dpr; c.height = h*dpr;
   const x = c.getContext('2d'); x.scale(dpr,dpr);
-  const vals = points.map(p => p.v);
-  const min = Math.min(...vals), max = Math.max(...vals), padL = 70, padR = 10, padT = 10, padB = 24;
-  const px = i => padL + i*(w-padL-padR)/(vals.length-1);
+  const lows = isCandle ? data.map(d => d.l) : data.map(d => d.v);
+  const highs = isCandle ? data.map(d => d.h) : data.map(d => d.v);
+  const min = Math.min(...lows), max = Math.max(...highs);
+  const padL = 70, padR = 10, padT = 10, padB = 24;
+  const step = (w-padL-padR)/data.length;
+  const px = i => padL + step*(i+0.5);
   const py = v => h-padB - (v-min)*(h-padT-padB)/((max-min)||1);
   x.strokeStyle = '#30363d'; x.fillStyle = '#8b949e'; x.font = '11px sans-serif';
   for (let i=0;i<=4;i++) {
     const v = min + (max-min)*i/4, y = py(v);
     x.beginPath(); x.moveTo(padL,y); x.lineTo(w-padR,y); x.stroke();
+    x.textAlign = 'left';
     x.fillText(usd(v), 4, y+4);
   }
-  const long = (points[points.length-1].t - points[0].t) > 2*86400000;
+  const long = (data[data.length-1].t - data[0].t) > 2*86400000;
   [0, 0.5, 1].forEach(f => {
-    const i = Math.round(f*(points.length-1));
-    const dt = new Date(points[i].t);
+    const i = Math.round(f*(data.length-1));
+    const dt = new Date(data[i].t);
     const lbl = long ? dt.toLocaleDateString() : dt.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
     x.textAlign = f===0 ? 'left' : f===1 ? 'right' : 'center';
     x.fillText(lbl, px(i), h-6);
   });
   x.textAlign = 'left';
-  x.beginPath(); vals.forEach((v,i)=> i? x.lineTo(px(i),py(v)) : x.moveTo(px(i),py(v)));
-  x.strokeStyle = '#f7931a'; x.lineWidth = 2; x.stroke();
+  if (isCandle) {
+    const bw = Math.max(1, Math.min(14, step*0.7));
+    data.forEach((d,i) => {
+      const up = d.c >= d.o;
+      x.strokeStyle = x.fillStyle = up ? '#3fb950' : '#f85149';
+      x.lineWidth = 1;
+      x.beginPath(); x.moveTo(px(i), py(d.h)); x.lineTo(px(i), py(d.l)); x.stroke();
+      const top = py(Math.max(d.o, d.c)), bot = py(Math.min(d.o, d.c));
+      x.fillRect(px(i)-bw/2, top, bw, Math.max(1, bot-top));
+    });
+  } else {
+    x.beginPath(); data.forEach((d,i)=> i? x.lineTo(px(i),py(d.v)) : x.moveTo(px(i),py(d.v)));
+    x.strokeStyle = '#f7931a'; x.lineWidth = 2; x.stroke();
+  }
 }
 
 const FEEDS = [
