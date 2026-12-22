@@ -1,15 +1,24 @@
-import json, os, re, urllib.request, urllib.parse
+import json, os, re, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 FEEDS = [
-    ("CoinDesk", "https://www.coindesk.com/arc/outboundfeeds/rss/"),
     ("Cointelegraph", "https://cointelegraph.com/rss/tag/bitcoin"),
+    ("CoinDesk", "https://www.coindesk.com/arc/outboundfeeds/rss/"),
     ("Bitcoin Magazine", "https://bitcoinmagazine.com/.rss/full/"),
+    ("Decrypt", "https://decrypt.co/feed"),
+    ("Bitcoinist", "https://bitcoinist.com/feed/"),
 ]
 
+MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-flash-latest"]
+
+BROWSER = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept": "application/rss+xml, application/xml, text/xml, */*",
+}
+
 def get(url, headers=None, data=None):
-    req = urllib.request.Request(url, data=data, headers=headers or {"User-Agent": "Mozilla/5.0"})
+    req = urllib.request.Request(url, data=data, headers=headers or BROWSER)
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read()
 
@@ -18,6 +27,7 @@ def clean(text):
 
 headlines = []
 for name, url in FEEDS:
+    count = 0
     try:
         root = ET.fromstring(get(url))
         for item in root.iter("item"):
@@ -26,8 +36,10 @@ for name, url in FEEDS:
             link = item.findtext("link") or ""
             if title:
                 headlines.append({"source": name, "title": title, "summary": desc, "link": link})
-            if len([h for h in headlines if h["source"] == name]) >= 10:
+                count += 1
+            if count >= 8:
                 break
+        print("Feed ok:", name, count)
     except Exception as e:
         print("Feed failed:", name, e)
 
@@ -47,14 +59,27 @@ prompt = (
 )
 
 key = os.environ["GEMINI_API_KEY"]
-url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
 body = json.dumps({
     "contents": [{"parts": [{"text": prompt}]}],
     "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
 }).encode()
-raw = get(url, headers={"Content-Type": "application/json", "x-goog-api-key": key}, data=body)
-text = json.loads(raw)["candidates"][0]["content"]["parts"][0]["text"]
-result = json.loads(text)
+
+result = None
+for model in MODELS:
+    try:
+        url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % model
+        raw = get(url, headers={"Content-Type": "application/json", "x-goog-api-key": key}, data=body)
+        text = json.loads(raw)["candidates"][0]["content"]["parts"][0]["text"]
+        result = json.loads(text)
+        print("Model worked:", model)
+        break
+    except urllib.error.HTTPError as e:
+        print("Model failed:", model, e.code, e.read().decode()[:300])
+    except Exception as e:
+        print("Model failed:", model, e)
+
+if result is None:
+    raise SystemExit("No Gemini model worked, keeping the old data file.")
 
 result["updated"] = datetime.now(timezone.utc).isoformat()
 result["sources"] = headlines[:12]
