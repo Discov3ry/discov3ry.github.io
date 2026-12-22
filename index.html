@@ -28,6 +28,13 @@
   .news li { padding:10px 0; border-bottom:1px solid var(--line); list-style:none; }
   .news ul { margin:0; padding:0; }
   .news small { color:var(--muted); }
+  .topic { padding:10px 0; border-bottom:1px solid var(--line); }
+  .topic:last-child { border-bottom:0; }
+  .topic p, #outlookText { margin:4px 0 0; }
+  .badge { display:inline-block; margin:8px 0 4px; padding:3px 12px; border-radius:999px; font-weight:600; background:var(--line); }
+  .badge.bullish { background:var(--green); color:var(--bg); }
+  .badge.bearish { background:var(--red); color:var(--bg); }
+  .badge.mixed { background:var(--orange); color:var(--bg); }
   footer { text-align:center; color:var(--muted); font-size:.8rem; padding:20px; }
 </style>
 </head>
@@ -56,6 +63,18 @@
     <div class="ranges" id="ranges"></div>
     <canvas id="chart"></canvas>
     <div class="sub" id="chartSource"></div>
+  </section>
+
+  <section class="card">
+    <div class="sub">News summary (written by AI from the headlines)</div>
+    <div id="topics">Loading summary...</div>
+    <div class="sub" id="summaryUpdated"></div>
+  </section>
+
+  <section class="card">
+    <div class="sub">Analyst outlook (what analysts in the news expect)</div>
+    <span class="badge" id="outlook">...</span>
+    <p id="outlookText"></p>
   </section>
 
   <section class="card news">
@@ -203,6 +222,35 @@ function drawChart() {
   }
 }
 
+async function loadSummary() {
+  const box = document.getElementById('topics');
+  const badge = document.getElementById('outlook');
+  try {
+    const r = await fetch('data.json?t=' + Date.now());
+    if (!r.ok) throw new Error('data.json not found');
+    const d = await r.json();
+    box.textContent = '';
+    (d.main_topics || []).forEach(t => {
+      const div = document.createElement('div');
+      div.className = 'topic';
+      const b = document.createElement('b');
+      b.textContent = t.title;
+      const p = document.createElement('p');
+      p.textContent = t.summary;
+      div.append(b, p);
+      box.appendChild(div);
+    });
+    const dir = String(d.analyst_direction || 'unclear').toLowerCase();
+    badge.textContent = dir.charAt(0).toUpperCase() + dir.slice(1);
+    badge.className = 'badge ' + (['bullish','bearish','mixed'].includes(dir) ? dir : '');
+    document.getElementById('outlookText').textContent = d.analyst_summary || '';
+    if (d.updated) document.getElementById('summaryUpdated').textContent = 'Summary updated ' + new Date(d.updated).toLocaleString();
+  } catch(e) {
+    box.textContent = 'Summary unavailable right now.';
+    badge.textContent = 'Unavailable';
+  }
+}
+
 const FEEDS = [
   {name:'CoinDesk', url:'https://www.coindesk.com/arc/outboundfeeds/rss/'},
   {name:'Cointelegraph', url:'https://cointelegraph.com/rss/tag/bitcoin'},
@@ -227,7 +275,7 @@ async function loadNews() {
 }
 
 buildButtons();
-loadPrice(); loadExtras(); loadChart(); loadNews();
+loadPrice(); loadExtras(); loadChart(); loadNews(); loadSummary();
 setInterval(loadPrice, 30000);
 window.addEventListener('resize', drawChart);
 </script>
