@@ -1,26 +1,44 @@
 {
   "main_topics": [
     {
-      "title": "Quantum Threats and Preparedness",
-      "summary": "Bitcoin and other digital assets are facing growing scrutiny over quantum computing risks. Reports highlighting AI and post-quantum cryptography reviews have prompted developers to look at wallet upgrades, though analysts note Bitcoin lags behind networks like Ethereum and Solana."
+      "title": "Quantum Threat and Upgrades",
+      "summary": "Bitcoin and other cryptocurrencies are increasingly focused on post-quantum cryptography preparations. Reports from AI firm Anthropic and discussions involving developers highlight upcoming quantum-resistant wallet upgrades and vault targets."
     },
     {
-      "title": "Price Volatility and Macroeconomics",
-      "summary": "Bitcoin prices fluctuated near the $45K to $49K range, driven by shifting US inflation data, interest rate hike expectations, and macroeconomic tensions. Outflows from US spot Bitcoin ETFs also weighed on market momentum."
+      "title": "Inflation and Market Volatility",
+      "summary": "Bitcoin prices fluctuated near the $45,000 to $48,000 range, reacting to US inflation data, PCE reports, and shifting expectations regarding Federal Reserve interest rate hikes. Meanwhile, spot Bitcoin ETFs experienced notable outflows in December."
     },
     {
-      "title": "Regulatory and Mining Developments",
-      "summary": "Regulatory bodies and international agencies are ramping up oversight, with China proposing a broader definition of crypto mining that encompasses rig production and sales. Meanwhile, US House leaders are urging financial institutions to transition to post-quantum cryptography."
+      "title": "Institutional Adoption and Banking",
+      "summary": "Traditional financial institutions continue expanding crypto offerings, as evidenced by Russia's Sberbank rolling out Bitcoin and Ether trading in its app. Additionally, discussions surrounding Bitcoin treasury companies and Tether's launch on the Bitcoin network highlight ongoing institutional integration."
     },
     {
-      "title": "Stablecoins and Network Activity",
-      "summary": "Tether's USDT launched on the Bitcoin network, while overall stablecoin supplies saw notable shifts, including drops in USDT across various chains and a rebound in USDe supply."
+      "title": "Global Regulation and Mining",
+      "summary": "China proposed a wider definition of crypto mining encompassing hardware production, sales, and repairs. US congressional leaders also urged financial institutions to immediately transition to post-quantum cryptography."
     }
   ],
-  "analyst_direction": "mixed",
-  "analyst_summary": "Analysts and corporate strategists express a mix of caution and long-term optimism regarding Bitcoin's trajectory. T. Rowe Price's Blue Macellari expects a 2027 rebound driven by potential Federal Reserve pivots and quantum upgrades, while Morgan Stanley's Felix Stratmann argues that AI and quantum risks do not invalidate digital assets despite Bitcoin lagging behind on quantum preparations.",
-  "updated": "2026-12-24T05:56:35.381905+00:00",
+  "analyst_direction": "bullish",
+  "analyst_summary": "Analysts quoted in the articles lean bullish for the medium term, expecting a market rebound by 2027. T. Rowe Price's Blue Macellari points to a Federal Reserve pivot and upcoming quantum upgrades as factors priming Bitcoin for a 2027 rebound, while Allen Helm shares a positive 2027 outlook for Bitcoin treasury companies like Strategy, Strive, and Metaplanet.",
+  "updated": "2026-12-24T13:43:28.105639+00:00",
   "sources": [
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
@@ -50,24 +68,6 @@
       "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
       "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
       "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
-      "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
-      "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-      "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
-      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Bitcoin Magazine",
