@@ -2,31 +2,25 @@
   "main_topics": [
     {
       "title": "Quantum Threats and Preparedness",
-      "summary": "Bitcoin and other cryptocurrencies are facing increased scrutiny regarding quantum computing risks. Analysts and developers are discussing post-quantum cryptography upgrades, with expectations for major proposals and wallet signature backups in 2027."
+      "summary": "Bitcoin and other digital assets are facing growing scrutiny over quantum computing risks. Reports highlighting AI and post-quantum cryptography reviews have prompted developers to look at wallet upgrades, though analysts note Bitcoin lags behind networks like Ethereum and Solana."
     },
     {
-      "title": "Bitcoin Price Volatility and Inflation",
-      "summary": "Bitcoin recently rallied toward $49,000 before paring gains down to the $45,000 to $47,000 range. The price movements were driven by US inflation data, rate hike expectations, and hot PCE reports."
+      "title": "Price Volatility and Macroeconomics",
+      "summary": "Bitcoin prices fluctuated near the $45K to $49K range, driven by shifting US inflation data, interest rate hike expectations, and macroeconomic tensions. Outflows from US spot Bitcoin ETFs also weighed on market momentum."
     },
     {
-      "title": "Zcash and Privacy Coins Surge",
-      "summary": "Zcash experienced significant price volatility and double-digit surges after AI firm Anthropic highlighted its cryptography as highly sophisticated. The token traded actively between $600 and over $800."
+      "title": "Regulatory and Mining Developments",
+      "summary": "Regulatory bodies and international agencies are ramping up oversight, with China proposing a broader definition of crypto mining that encompasses rig production and sales. Meanwhile, US House leaders are urging financial institutions to transition to post-quantum cryptography."
     },
     {
-      "title": "Global Regulation and Mining Crackdowns",
-      "summary": "Regulatory news includes China proposing a wider definition for crypto mining to encompass rig production and sales, Ukraine signing a crypto legalization law, and institutional developments globally."
+      "title": "Stablecoins and Network Activity",
+      "summary": "Tether's USDT launched on the Bitcoin network, while overall stablecoin supplies saw notable shifts, including drops in USDT across various chains and a rebound in USDe supply."
     }
   ],
-  "analyst_direction": "bullish",
-  "analyst_summary": "Analysts such as T. Rowe Price’s Blue Macellari expect a market rebound by 2027, driven by a potential Fed pivot and necessary quantum upgrades. Meanwhile, Morgan Stanley global digital asset strategist Felix Stratmann notes that while Bitcoin lags behind Ethereum and Solana in quantum preparation, these risks do not invalidate digital assets as a whole.",
-  "updated": "2026-12-23T22:51:30.621272+00:00",
+  "analyst_direction": "mixed",
+  "analyst_summary": "Analysts and corporate strategists express a mix of caution and long-term optimism regarding Bitcoin's trajectory. T. Rowe Price's Blue Macellari expects a 2027 rebound driven by potential Federal Reserve pivots and quantum upgrades, while Morgan Stanley's Felix Stratmann argues that AI and quantum risks do not invalidate digital assets despite Bitcoin lagging behind on quantum preparations.",
+  "updated": "2026-12-24T05:56:35.381905+00:00",
   "sources": [
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
@@ -70,6 +64,24 @@
       "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
+      "source": "Cointelegraph",
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+      "summary": "&#9654;Bitcoin Magazine\n\nAllen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF\nBitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet.\nThis post Allen Helm: Bitcoin Treasury Comp",
+      "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+      "summary": "&#9654;Bitcoin Magazine\n\nTether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO\nUTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bitcoin network.\nThis post Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTE",
+      "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo"
+    },
+    {
       "source": "Bitcoin Magazine",
       "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
       "summary": "&#9654;Bitcoin Magazine\n\nT. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound\nT.\nThis post T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick Green.",
@@ -80,18 +92,6 @@
       "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
       "summary": "Bitcoin Magazine\n\nMorgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets\nMorgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the",
       "link": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
-      "summary": "Bitcoin Magazine\n\nBitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report\nThe bitcoin price fell to a low of $46,073 on Wednesday after November PCE inflation topped forecasts, paring a Tuesday rally that carried it to $49,500.\nThis post Bitcoin Price Surrenders P",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
-      "summary": "Bitcoin Magazine\n\nHouse Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’\nThe chairs and ranking members of the House Financial Services and Intelligence committees called the shift to post-quantum cryptography a “no-fail mission” for the economy and nation",
-      "link": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions"
     }
   ]
 }
