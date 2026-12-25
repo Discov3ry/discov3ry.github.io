@@ -1,37 +1,49 @@
 {
   "main_topics": [
     {
-      "title": "Bitcoin Price Volatility and Macro Pressures",
-      "summary": "Bitcoin traded near $47,000 to $50,000 as easing global tensions and a US-China trade truce provided support, while US inflation data and rate hike expectations weighed on momentum."
+      "title": "Bitcoin Price Volatility Around $50K",
+      "summary": "Bitcoin recently tapped the $50,000 milestone amid holiday rallies and easing global tensions, though it faces ongoing risks from weak ETF demand, hot inflation data, and potential technical hurdles."
+    },
+    {
+      "title": "ETF Inflows and Outflows",
+      "summary": "US spot Bitcoin ETFs experienced volatile flows, with notable December outflows countered by temporary holiday inflows like the $282 million drawn on Christmas Eve."
     },
     {
       "title": "Quantum Computing and Security Threats",
-      "summary": "Markets reacted to AI-assisted quantum reviews and developer proposals for quantum-resistant wallet signatures, with analysts noting Bitcoin is slightly behind competitors in quantum preparation."
+      "summary": "Analysts and strategists from Morgan Stanley and T. Rowe Price have highlighted concerns that Bitcoin is lagging behind protocols like Ethereum and Solana in quantum preparation, prompting increased focus on post-quantum cryptography."
     },
     {
-      "title": "Institutional Adoption and Infrastructure",
-      "summary": "Major traditional financial institutions expanded their crypto offerings, including Sberbank rolling out crypto trading and Tether launching USDT directly on the Bitcoin network."
-    },
-    {
-      "title": "Altcoin Movements and Market Trends",
-      "summary": "Various altcoins experienced notable price actions, with Zcash surging following positive AI model commentary, and Monero and Ethereum posting significant short-term recoveries."
+      "title": "Institutional Adoption and Traditional Finance Integration",
+      "summary": "Developments such as Russia's Sberbank rolling out crypto trading, Tether launching USDT on the Bitcoin network, and discussions surrounding corporate treasury outlooks highlight ongoing integration with traditional financial systems."
     }
   ],
   "analyst_direction": "mixed",
-  "analyst_summary": "Analysts quoted in the reports have mixed expectations for Bitcoin and digital assets heading into the future. T. Rowe Price's Blue Macellari expects a 2027 rebound driven by a Fed pivot and quantum upgrades, while Morgan Stanley strategist Felix Stratmann notes that Bitcoin lags slightly on quantum preparation but argues that AI and quantum risks do not invalidate digital assets. Additionally, SALT Lending CEO Shawn Owen predicts an inevitable next Fed print for 2027.",
-  "updated": "2026-12-24T22:47:48.342349+00:00",
+  "analyst_summary": "Analysts and industry figures quoted across the sources offer a divided outlook for Bitcoin and related assets. T. Rowe Price's Blue Macellari sees a potential 2027 rebound driven by Fed pivots and quantum upgrades, while SALT Lending CEO Shawn Owen predicts inevitable future Federal Reserve money printing. Conversely, Morgan Stanley strategist Felix Stratmann notes that Bitcoin is currently 'somewhat behind' on quantum preparations, and other commentators warn of near-term risks including potential January rate hikes and bearish technical patterns.",
+  "updated": "2026-12-25T13:36:44.954976+00:00",
   "sources": [
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Cointelegraph",
@@ -56,18 +68,6 @@
       "title": "How to survive a merry little crypto interrogation this Christmas",
       "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
       "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-      "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
-      "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Bitcoin Magazine",
