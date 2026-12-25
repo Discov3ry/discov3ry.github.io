@@ -1,26 +1,38 @@
 {
   "main_topics": [
     {
-      "title": "Bitcoin Price Volatility Around $50K",
-      "summary": "Bitcoin recently tapped the $50,000 milestone amid holiday rallies and easing global tensions, though it faces ongoing risks from weak ETF demand, hot inflation data, and potential technical hurdles."
+      "title": "Bitcoin Price Volatility and Holiday Rally",
+      "summary": "Bitcoin briefly tapped $50,000 around Christmas, driven by easing global tensions and a US-China trade truce extension, though it later faced pressure from hot US inflation data and weak spot ETF demand."
     },
     {
-      "title": "ETF Inflows and Outflows",
-      "summary": "US spot Bitcoin ETFs experienced volatile flows, with notable December outflows countered by temporary holiday inflows like the $282 million drawn on Christmas Eve."
+      "title": "Institutional Adoption and Wall Street Integration",
+      "summary": "Growing institutional involvement, such as Russia's Sberbank launching crypto trading and US spot Bitcoin ETFs seeing fluctuating flows, has sparked debates regarding Bitcoin's original promise of decentralization."
     },
     {
-      "title": "Quantum Computing and Security Threats",
-      "summary": "Analysts and strategists from Morgan Stanley and T. Rowe Price have highlighted concerns that Bitcoin is lagging behind protocols like Ethereum and Solana in quantum preparation, prompting increased focus on post-quantum cryptography."
+      "title": "Technical Challenges and Security Concerns",
+      "summary": "Analysts and strategists from Morgan Stanley and T. Rowe Price have highlighted concerns that Bitcoin is lagging behind other networks like Ethereum in quantum computing and AI threat preparations."
     },
     {
-      "title": "Institutional Adoption and Traditional Finance Integration",
-      "summary": "Developments such as Russia's Sberbank rolling out crypto trading, Tether launching USDT on the Bitcoin network, and discussions surrounding corporate treasury outlooks highlight ongoing integration with traditional financial systems."
+      "title": "Ecosystem Developments and Major Asset Launches",
+      "summary": "Tether's USDT launched on the Bitcoin mainnet via UTEXO, while on-chain data showed significant movement among dormant Bitcoin wallets and continued whale accumulation ahead of the holidays."
     }
   ],
   "analyst_direction": "mixed",
-  "analyst_summary": "Analysts and industry figures quoted across the sources offer a divided outlook for Bitcoin and related assets. T. Rowe Price's Blue Macellari sees a potential 2027 rebound driven by Fed pivots and quantum upgrades, while SALT Lending CEO Shawn Owen predicts inevitable future Federal Reserve money printing. Conversely, Morgan Stanley strategist Felix Stratmann notes that Bitcoin is currently 'somewhat behind' on quantum preparations, and other commentators warn of near-term risks including potential January rate hikes and bearish technical patterns.",
-  "updated": "2026-12-25T13:36:44.954976+00:00",
+  "analyst_summary": "Commentators and strategists offer a mixed outlook for Bitcoin moving forward. While figures like SALT Lending CEO Shawn Owen and T. Rowe Price's Blue Macellari anticipate a potential rebound and point to future Fed pivots or 2027 horizons, others like Morgan Stanley's Felix Stratmann warn that Bitcoin is currently lagging behind competitors in quantum preparedness amid a volatile macroeconomic backdrop.",
+  "updated": "2026-12-25T22:47:29.930749+00:00",
   "sources": [
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
@@ -32,12 +44,6 @@
       "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
       "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
       "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Cointelegraph",
@@ -64,10 +70,10 @@
       "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
-      "source": "Cointelegraph",
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "summary": "&#9654;Bitcoin Magazine\n\nBitcoin: The Fed Stole Christmas\nBMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas.\nThis post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas"
     },
     {
       "source": "Bitcoin Magazine",
@@ -86,12 +92,6 @@
       "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
       "summary": "&#9654;Bitcoin Magazine\n\nAllen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF\nBitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet.\nThis post Allen Helm: Bitcoin Treasury Comp",
       "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
-      "summary": "&#9654;Bitcoin Magazine\n\nTether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO\nUTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bitcoin network.\nThis post Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTE",
-      "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo"
     }
   ]
 }
