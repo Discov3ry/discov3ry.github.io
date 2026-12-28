@@ -1,33 +1,61 @@
 {
   "main_topics": [
     {
-      "title": "Bitcoin Price Action and Market Volatility",
-      "summary": "Bitcoin recently touched $50,000 amid holiday rallies and easing global tensions, though it has also faced pressure from hot PCE inflation data, rate hike expectations, and potential technical weaknesses like a January death cross."
+      "title": "Christmas Price Action and Volatility",
+      "summary": "Bitcoin briefly reclaimed $50,000 around Christmas, fueling a holiday rally, though prices later slipped due to hot PCE inflation reports and historical year-end weakness."
     },
     {
-      "title": "Institutional Adoption and ETFs",
-      "summary": "Wall Street's ongoing embrace of Bitcoin continues to raise questions about decentralization, while spot Bitcoin ETFs experience fluctuating inflows and outflows, and traditional institutions like Sberbank roll out crypto trading."
+      "title": "Institutional Adoption and Government Holdings",
+      "summary": "Growing Wall Street integration and sovereign Bitcoin holdings raised debates over decentralization, alongside market anxiety regarding potential government sell-offs."
     },
     {
-      "title": "Long-Term Outlook and Technological Upgrades",
-      "summary": "Analysts and industry figures are looking toward 2027 with discussions surrounding Fed policy, Bitcoin treasury companies, USDT launching on the Bitcoin network, and quantum preparation challenges."
+      "title": "Technology Upgrades and Network Developments",
+      "summary": "Discussions emerged around Bitcoin's preparation for quantum threats, with Morgan Stanley noting Bitcoin lags behind Ethereum and Solana, while Tether's USDT launched on the Bitcoin network."
+    },
+    {
+      "title": "2027 Outlooks and Economic Factors",
+      "summary": "Industry experts and executives shared their 2027 outlooks, pointing to potential Federal Reserve pivots and predictable monetary policies to prime the digital asset for a rebound."
     }
   ],
-  "analyst_direction": "mixed",
-  "analyst_summary": "Analysts and industry figures quoted in the reports express varied expectations for the medium-to-long term. Shawn Owen and T. Rowe Price's Blue Macellari look ahead to 2027 with expectations of a Fed pivot and a potential rebound, while Morgan Stanley's Felix Stratmann points out that Bitcoin is somewhat behind on quantum preparation compared to peers.",
-  "updated": "2026-12-27T05:34:54.270097+00:00",
+  "analyst_direction": "bullish",
+  "analyst_summary": "Analysts and industry strategists anticipate a strong rebound for Bitcoin heading into 2027, driven by potential Federal Reserve rate pivots and anticipated network upgrades. Figures like T. Rowe Price’s Blue Macellari and SALT Lending CEO Shawn Owen point toward favorable macroeconomic conditions and inevitable liquidity prints aiding the asset's recovery.",
+  "updated": "2026-12-28T06:10:20.083025+00:00",
   "sources": [
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "The West is building walls. Build your plan B first",
+      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Cointelegraph",
@@ -40,30 +68,6 @@
       "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
       "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
       "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Bitcoin Magazine",
