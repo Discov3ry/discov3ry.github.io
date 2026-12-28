@@ -1,31 +1,43 @@
 {
   "main_topics": [
     {
-      "title": "Christmas Price Action and Volatility",
-      "summary": "Bitcoin briefly reclaimed $50,000 around Christmas, fueling a holiday rally, though prices later slipped due to hot PCE inflation reports and historical year-end weakness."
+      "title": "Strategy Pauses Bitcoin Purchases",
+      "summary": "Strategy paused its Bitcoin acquisitions, instead utilizing raised funds to repurchase $243 million in STRC preferred shares and bolstering its cash reserves."
     },
     {
-      "title": "Institutional Adoption and Government Holdings",
-      "summary": "Growing Wall Street integration and sovereign Bitcoin holdings raised debates over decentralization, alongside market anxiety regarding potential government sell-offs."
+      "title": "Coinbase Christmas Exploit",
+      "summary": "Coinbase confirmed a deposit processing bug on Christmas Day that allowed attackers to drain a small amount of corporate cash, with trackers estimating $86 million in withdrawals."
     },
     {
-      "title": "Technology Upgrades and Network Developments",
-      "summary": "Discussions emerged around Bitcoin's preparation for quantum threats, with Morgan Stanley noting Bitcoin lags behind Ethereum and Solana, while Tether's USDT launched on the Bitcoin network."
+      "title": "Bitcoin Price Volatility",
+      "summary": "Bitcoin slipped below $48,000 following macro events including U.S. strikes on Cuba and China chip curbs, giving up its earlier Christmas rally above $50,000."
     },
     {
-      "title": "2027 Outlooks and Economic Factors",
-      "summary": "Industry experts and executives shared their 2027 outlooks, pointing to potential Federal Reserve pivots and predictable monetary policies to prime the digital asset for a rebound."
+      "title": "Mt. Gox Transfer Activity",
+      "summary": "Mt. Gox broke months of silence by transferring $1.66 billion in Bitcoin across multiple addresses in a series of calculated transactions."
     }
   ],
-  "analyst_direction": "bullish",
-  "analyst_summary": "Analysts and industry strategists anticipate a strong rebound for Bitcoin heading into 2027, driven by potential Federal Reserve rate pivots and anticipated network upgrades. Figures like T. Rowe Price’s Blue Macellari and SALT Lending CEO Shawn Owen point toward favorable macroeconomic conditions and inevitable liquidity prints aiding the asset's recovery.",
-  "updated": "2026-12-28T06:10:20.083025+00:00",
+  "analyst_direction": "mixed",
+  "analyst_summary": "Analysts and commentators share a mixed outlook for Bitcoin and the broader crypto sector. Shawn Owen (SALT Lending co-founder and CEO) shares a 2027 investing outlook noting an inevitable next Fed print, while Mark Valek (Incrementum partner) warns that the sovereign debt crisis is still in its early stages.",
+  "updated": "2026-12-28T16:25:52.501325+00:00",
   "sources": [
+    {
+      "source": "Cointelegraph",
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
+      "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "summary": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
+      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Cointelegraph",
@@ -58,40 +70,28 @@
       "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+      "source": "Bitcoin Magazine",
+      "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+      "summary": "Bitcoin Magazine\n\nCoinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals\nCoinbase said a deposit processing bug let attackers take “a small amount” of its corporate cash on Christmas Day, while on-chain trackers counte",
+      "link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Bitcoin: The Fed Stole Christmas",
-      "summary": "&#9654;Bitcoin Magazine\n\nBitcoin: The Fed Stole Christmas\nBMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas.\nThis post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas"
+      "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
+      "summary": "Bitcoin Magazine\n\nStrive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC\nStrive bought 94 bitcoin at an average of $48,344 between Dec. 19 and Dec. 24, lifting its holdings to 44,444 BTC, and sold $26.7 million of Class A stock.\nThis post Strive (ASST) Buys 94 Bitcoin at $48,344, L",
+      "link": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
-      "summary": "&#9654;Bitcoin Magazine\n\nHow to Talk Bitcoin to Your Relatives Over the Holidays\nGrace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table.\nThis post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared on Bitcoin Magazine a",
-      "link": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays"
+      "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
+      "summary": "Bitcoin Magazine\n\nBitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000\nThe bitcoin price fell to $47,646.46 early Monday after a U.S. strike on Cuba and tighter U.S. chip export limits on China, surrendering a Christmas Day cli",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
-      "summary": "&#9654;Bitcoin Magazine\n\nShawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027\nSALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile year.\nThis post Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 first a",
-      "link": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
-      "summary": "&#9654;Bitcoin Magazine\n\nAllen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF\nBitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet.\nThis post Allen Helm: Bitcoin Treasury Comp",
-      "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf"
+      "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
+      "summary": "Bitcoin Magazine\n\nStrategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock\nStrategy (MSTR), the largest corporate holder of bitcoin, bought no bitcoin between Dec. 21 and Dec. 27 and spent $242.6 million buying back shares of its STRC preferred stock, the comp",
+      "link": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases"
     }
   ]
 }
