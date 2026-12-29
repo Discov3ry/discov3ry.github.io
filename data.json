@@ -1,37 +1,47 @@
 {
   "main_topics": [
     {
-      "title": "Strategy Pauses Bitcoin Purchases",
-      "summary": "Strategy paused its Bitcoin acquisitions, instead utilizing raised funds to repurchase $243 million in STRC preferred shares and bolstering its cash reserves."
+      "title": "Bitcoin Price Volatility and Macro Events",
+      "summary": "Bitcoin fell below $48,000 following geopolitical tensions, including U.S. strikes on Cuba and new chip export restrictions on China. The drop wiped out gains from a brief Christmas recovery above $50,000."
+    },
+    {
+      "title": "Corporate and Institutional Holdings",
+      "summary": "Strategy paused its routine Bitcoin purchases, raising $300 million to buy back preferred stock instead. Meanwhile, Strive expanded its holdings by purchasing 94 Bitcoin to reach 44,444 BTC."
     },
     {
       "title": "Coinbase Christmas Exploit",
-      "summary": "Coinbase confirmed a deposit processing bug on Christmas Day that allowed attackers to drain a small amount of corporate cash, with trackers estimating $86 million in withdrawals."
+      "summary": "Coinbase confirmed a deposit processing bug on Christmas Day that allowed attackers to drain a portion of its corporate cash, with on-chain trackers estimating roughly $86 million in suspicious withdrawals."
     },
     {
-      "title": "Bitcoin Price Volatility",
-      "summary": "Bitcoin slipped below $48,000 following macro events including U.S. strikes on Cuba and China chip curbs, giving up its earlier Christmas rally above $50,000."
+      "title": "Mt. Gox Wallet Movement",
+      "summary": "Wallets linked to the defunct Mt. Gox exchange transferred $1.66 billion in Bitcoin to new addresses, nearly emptying the remaining balance held by the estate."
     },
     {
-      "title": "Mt. Gox Transfer Activity",
-      "summary": "Mt. Gox broke months of silence by transferring $1.66 billion in Bitcoin across multiple addresses in a series of calculated transactions."
+      "title": "Mining Difficulty Decline",
+      "summary": "Bitcoin's mining difficulty dropped 5.94% to 126.67 trillion, locking in its first annual decline on record amid shifting market conditions."
     }
   ],
-  "analyst_direction": "mixed",
-  "analyst_summary": "Analysts and commentators share a mixed outlook for Bitcoin and the broader crypto sector. Shawn Owen (SALT Lending co-founder and CEO) shares a 2027 investing outlook noting an inevitable next Fed print, while Mark Valek (Incrementum partner) warns that the sovereign debt crisis is still in its early stages.",
-  "updated": "2026-12-28T16:25:52.501325+00:00",
+  "analyst_direction": "bearish",
+  "analyst_summary": "Commentators and market reports indicate a challenging period for Bitcoin as it braces for back-to-back annual losses and faces headwinds from macroeconomic uncertainty and geopolitical tensions. Hyperscale Data founder Todd Ault pushed back against recent concerns, dismissing the quantum computing threat as a 'hit job' meant to discredit Bitcoin, though overall market sentiment remains pressured by year-end risk aversion.",
+  "updated": "2026-12-29T01:48:09.117092+00:00",
   "sources": [
-    {
-      "source": "Cointelegraph",
-      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-      "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
-      "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
+      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
+      "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Cointelegraph",
@@ -64,34 +74,28 @@
       "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
+      "summary": "Bitcoin Magazine\n\nBitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record\nBitcoin’s mining difficulty fell 5.94% to 126.67 trillion on Sunday, leaving it 14.6% below its 2025 close with one adjustment left before the year ends in January.\nThis post Bit",
+      "link": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+      "summary": "&#9654;Bitcoin Magazine\n\nTodd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin\nHyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, an innovation the government can't control.\nThis post Todd Ault: The Quantum Scare Is a “Hit Job” on B",
+      "link": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders",
+      "summary": "Bitcoin Magazine\n\nThe Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders\nFrom The Global Issue: Inside Soweto West, Kibera, where a decade-old trust network — not a killer app — made a Bitcoin circular economy survive.\nThis post The Global Issue:",
+      "link": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
       "summary": "Bitcoin Magazine\n\nCoinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals\nCoinbase said a deposit processing bug let attackers take “a small amount” of its corporate cash on Christmas Day, while on-chain trackers counte",
       "link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
-      "summary": "Bitcoin Magazine\n\nStrive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC\nStrive bought 94 bitcoin at an average of $48,344 between Dec. 19 and Dec. 24, lifting its holdings to 44,444 BTC, and sold $26.7 million of Class A stock.\nThis post Strive (ASST) Buys 94 Bitcoin at $48,344, L",
-      "link": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
-      "summary": "Bitcoin Magazine\n\nBitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000\nThe bitcoin price fell to $47,646.46 early Monday after a U.S. strike on Cuba and tighter U.S. chip export limits on China, surrendering a Christmas Day cli",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
-      "summary": "Bitcoin Magazine\n\nStrategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock\nStrategy (MSTR), the largest corporate holder of bitcoin, bought no bitcoin between Dec. 21 and Dec. 27 and spent $242.6 million buying back shares of its STRC preferred stock, the comp",
-      "link": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases"
     }
   ]
 }
