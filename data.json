@@ -1,31 +1,37 @@
 {
   "main_topics": [
     {
-      "title": "Bitcoin Price & Market Conditions",
-      "summary": "Bitcoin traded near $48,600, heading for its worst year since 2022 amid a December sell-off. Analysts warn that climbing US Treasury yields and macroeconomic pressures could push prices down toward $45,000."
+      "title": "Bitcoin Price Volatility and Yearly Performance",
+      "summary": "Bitcoin recently experienced a sudden late-day rally surging toward $50,000, even as it heads toward its worst yearly performance since 2022 amid Fed rate hike signals and cryptography fears."
     },
     {
-      "title": "Major Security Breaches & Hacks",
-      "summary": "Cryptocurrency exchanges faced severe security threats, highlighted by a Coinbase hacker who stole $87 million after a 19-month preparation, and the Brasil Bitcoin exchange halting operations following a suspected $6.7 million hack."
+      "title": "Coinbase Christmas Day Exploit",
+      "summary": "Coinbase confirmed an $87.5 million loss from a Christmas Day exploit where an attacker leveraged a bug in Solana deposit software to make fake deposits, though customer funds were unaffected."
     },
     {
-      "title": "Global Regulation & Government Action",
-      "summary": "Governments worldwide advanced new policies, with Russian President Putin signing a law making illegal crypto mining a crime punishable by up to five years in prison, while Kazakhstan launched a strategic mining project to feed a state crypto reserve."
+      "title": "Post-Quantum Security Developments",
+      "summary": "Bitcoin developers moved closer to a post-quantum upgrade following a compromise between the Waystone and Hashstone proposals, matching recent NSA warnings regarding elliptic curve cryptography."
     },
     {
-      "title": "Institutional Adoption & ETFs",
-      "summary": "Wall Street continued shaping the sector as major firms launched new crypto funds, though spot Bitcoin ETFs are on track to post their first year of net outflows. Meanwhile, experts look to trends like tokenized assets and institutional investments heading into 2027."
+      "title": "Regulatory and Market Trends for 2027",
+      "summary": "Reports highlighted shifting crypto regulations, institutional trends like tokenized financial assets, and potential Wall Street ties heading into 2027 across multiple jurisdictions."
     }
   ],
-  "analyst_direction": "bearish",
-  "analyst_summary": "Analysts and market commentators lean bearish for the near term, noting that Bitcoin is heading for its worst year since 2022 and facing downside risk toward $45,000 as US Treasury yields climb. Commentary points to ongoing macroeconomic pressures, tightening monetary policy, and persistent selling momentum keeping the market under pressure.",
-  "updated": "2026-12-30T14:09:37.179961+00:00",
+  "analyst_direction": "mixed",
+  "analyst_summary": "Analysts and market reports present a mixed outlook for the coming period, balancing near-term technical downside risks and poor yearly closes with specific multi-dollar forecasts. Sources note forecasts of $45,000 support levels alongside longer-term targets such as $85 for Solana, $1 for XRP, and $112 for OKB, depending on future market demand and institutional activity.",
+  "updated": "2026-12-30T23:42:18.170150+00:00",
   "sources": [
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
+      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Cointelegraph",
@@ -64,34 +70,28 @@
       "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
-      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+      "summary": "Bitcoin Magazine\n\nBitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally\nThe bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower.\nThis post Bitcoin Price Roars Toward $50,000 i",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
-      "summary": "Bitcoin Magazine\n\nBitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom\nThe bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by cryptography fears.\nT",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600"
+      "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+      "summary": "Bitcoin Magazine\n\nWaystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade\nWaystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remain",
+      "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
-      "summary": "Bitcoin Magazine\n\nIndia’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax\nIndia's Standing Committee on Finance presented its report on virtual digital assets to Parliament on Tuesday and asked the tax board to assess the 30% tax",
-      "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax"
+      "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+      "summary": "Bitcoin Magazine\n\nNSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin&#8217;s\nThe NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures.",
+      "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
-      "summary": "Bitcoin Magazine\n\nJudge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks\nJudge Lorna G. Schofield gave the Commodity Futures Trading Commission seven days to comply, suspending approvals for contracts with daily trading volume above $1 billion.\nThis post ",
-      "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
-      "summary": "Bitcoin Magazine\n\nHow Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk\nSALT Lending compares bitcoin-backed loans with SBA loans on funding speed, credit checks, rates, terms and risk, noting that each option carries trade-offs.\nThis post How Bi",
-      "link": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans"
+      "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+      "summary": "Bitcoin Magazine\n\nCoinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing\nCoinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025.\nTh",
+      "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss"
     }
   ]
 }
