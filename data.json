@@ -1,31 +1,49 @@
 {
   "main_topics": [
     {
-      "title": "Global Regulation and Taxation",
-      "summary": "Russian President Putin signed laws requiring crypto exchanges to withhold investor taxes by 2028 and making illegal mining a criminal offense with prison terms up to five years. Meanwhile, India's Parliamentary Finance Committee indicated the country is not ready for comprehensive crypto regulation and urged a review of its 30% tax."
+      "title": "Bitcoin Price & Market Conditions",
+      "summary": "Bitcoin traded near $48,600, heading for its worst year since 2022 amid a December sell-off. Analysts warn that climbing US Treasury yields and macroeconomic pressures could push prices down toward $45,000."
     },
     {
-      "title": "Kazakhstan National Crypto Reserve and Mining",
-      "summary": "Kazakhstan launched its first strategic mining project, requiring unsubsidized data centers to hand over 10% of mined coins to feed its $700 million state crypto reserve. Deputy Prime Minister Zhaslan Madiyev and government officials confirmed the integration of mined Bitcoin into the national reserve."
+      "title": "Major Security Breaches & Hacks",
+      "summary": "Cryptocurrency exchanges faced severe security threats, highlighted by a Coinbase hacker who stole $87 million after a 19-month preparation, and the Brasil Bitcoin exchange halting operations following a suspected $6.7 million hack."
     },
     {
-      "title": "Legal and Exchange Crackdowns",
-      "summary": "A federal judge halted single-stock perpetual contracts at Coinbase, Kalshi, and Bitnomial, finding that the CFTC likely overstepped its authority. Additionally, Brazilian exchange Brasil Bitcoin halted operations following a suspected $6.7 million hack."
+      "title": "Global Regulation & Government Action",
+      "summary": "Governments worldwide advanced new policies, with Russian President Putin signing a law making illegal crypto mining a crime punishable by up to five years in prison, while Kazakhstan launched a strategic mining project to feed a state crypto reserve."
     },
     {
-      "title": "Hacks, Exploits, and Thefts",
-      "summary": "South Korean intelligence warned that North Korea stole a record $6.96 billion in crypto in 2026 to evade international sanctions. Meanwhile, analysts traced a Christmas Day exploit at Coinbase where a hacker allegedly stole $87 million after a 19-month preparation."
+      "title": "Institutional Adoption & ETFs",
+      "summary": "Wall Street continued shaping the sector as major firms launched new crypto funds, though spot Bitcoin ETFs are on track to post their first year of net outflows. Meanwhile, experts look to trends like tokenized assets and institutional investments heading into 2027."
     }
   ],
   "analyst_direction": "bearish",
-  "analyst_summary": "Analysts and market observers highlight downside risks for Bitcoin, with Cointelegraph noting that geopolitical uncertainty and climbing US Treasury yields could drive Bitcoin down toward $45,000. Additionally, Bitcoinist reported that a week of trading left Christmas buyers down about $1,006 per coin as markets wrestled with liquidations and resistance levels.",
-  "updated": "2026-12-29T23:29:35.315110+00:00",
+  "analyst_summary": "Analysts and market commentators lean bearish for the near term, noting that Bitcoin is heading for its worst year since 2022 and facing downside risk toward $45,000 as US Treasury yields climb. Commentary points to ongoing macroeconomic pressures, tightening monetary policy, and persistent selling momentum keeping the market under pressure.",
+  "updated": "2026-12-30T14:09:37.179961+00:00",
   "sources": [
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
+      "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
+      "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Cointelegraph",
@@ -52,22 +70,10 @@
       "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-      "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
-      "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Crypto’s biggest market winners and losers of 2026",
-      "summary": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
-      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-      "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
-      "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+      "summary": "Bitcoin Magazine\n\nBitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom\nThe bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by cryptography fears.\nT",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600"
     },
     {
       "source": "Bitcoin Magazine",
@@ -86,12 +92,6 @@
       "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
       "summary": "Bitcoin Magazine\n\nHow Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk\nSALT Lending compares bitcoin-backed loans with SBA loans on funding speed, credit checks, rates, terms and risk, noting that each option carries trade-offs.\nThis post How Bi",
       "link": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
-      "summary": "Bitcoin Magazine\n\nVietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline\nVietnam licensed SCEX, which holds $384.8 million in charter capital, and the exchange set Jan. 5, 2027, as the start of services for investors.\nThis post Vietnam Grants SCEX Its Fir",
-      "link": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline"
     }
   ]
 }
