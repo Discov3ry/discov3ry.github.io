@@ -1,25 +1,25 @@
 {
   "main_topics": [
     {
-      "title": "Bitcoin Price Volatility and Yearly Performance",
-      "summary": "Bitcoin recently rallied toward $50,000 following $350 million in short liquidations, despite facing its worst annual performance since 2022. US spot Bitcoin ETFs are heading toward their first year of net outflows since launching in 2024."
+      "title": "Bitcoin Price Action and Market Trends",
+      "summary": "Bitcoin recently rallied toward $50,000 amid short liquidations, despite facing its worst annual performance since 2022 with a nearly 45% drop for 2026. Meanwhile, US spot ETFs experienced net outflows of over $7 billion for the year."
     },
     {
-      "title": "Coinbase Security Breach",
-      "summary": "Coinbase confirmed that a Christmas Day exploit cost the company $87.5 million due to a vulnerability in its Solana deposit software. Security executives noted that customer funds were unaffected, while analytics revealed the attacker tested the method for months."
+      "title": "Post-Quantum Security Developments",
+      "summary": "Bitcoin developers are discussing the Waystone compromise and post-quantum upgrades following recent NSA warnings regarding elliptic curves like secp256k1. Developer Matt Corallo advises caution on relying solely on current signature standards."
     },
     {
-      "title": "Post-Quantum Security Upgrades",
-      "summary": "Bitcoin developers are moving closer to a post-quantum upgrade through the Waystone compromise. This progress coincides with updated warnings from the NSA regarding elliptic curve cryptography."
+      "title": "Coinbase Security and Regulatory Challenges",
+      "summary": "Coinbase disclosed an $87.5 million loss from a Christmas exploit involving Solana deposits, though customer funds were unaffected. Additionally, the platform faces legal challenges regarding its leveraged Bitcoin perpetuals business."
     },
     {
-      "title": "Satoshi Nakamoto Holdings",
-      "summary": "Coinbase director Conor Grogan analyzed early mining activity and identified an additional 20,800 BTC that potentially belongs to Bitcoin creator Satoshi Nakamoto."
+      "title": "Global Regulatory and Corporate Updates",
+      "summary": "South Korea's Fair Trade Commission blocked Naver's acquisition of Dunamu over competition risks, while India's Parliamentary Finance Committee urged a review of the country's 30% crypto tax."
     }
   ],
   "analyst_direction": "mixed",
-  "analyst_summary": "Analysts and forecasters offer mixed expectations for various digital assets moving into 2027. Some commentators point to price targets such as a return to $1 for Gram and XRP reaching $1.05 based on market maker activity, while others highlight technical and volume hurdles for tokens like OKB and Cardano.",
-  "updated": "2026-12-31T14:22:48.178409+00:00",
+  "analyst_summary": "Analysts and commentators express mixed views on future asset trajectories, featuring both recovery targets and downward yearly wrap-ups. Bitcoinist pieces outline various specific targets and conditions for alternative tokens and networks, such as a potential $112 target for OKB, $0.183 for Cardano, a return to $1 for Gram and XRP, and $85 for Solana, depending on metrics like market maker activity, trading volumes, and network utility.",
+  "updated": "2026-12-31T23:29:33.818255+00:00",
   "sources": [
     {
       "source": "Cointelegraph",
