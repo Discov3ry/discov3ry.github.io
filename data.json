@@ -1,26 +1,44 @@
 {
   "main_topics": [
     {
-      "title": "Bitcoin Price and Market Movements",
-      "summary": "Bitcoin experienced volatility, briefly topping $51,000 amid short liquidations and later holding near $48,600 as it headed toward a difficult yearly finish influenced by Fed rate hike concerns and crypto cryptography fears."
+      "title": "Bitcoin Price Volatility and Yearly Performance",
+      "summary": "Bitcoin recently rallied toward $50,000 following $350 million in short liquidations, despite facing its worst annual performance since 2022. US spot Bitcoin ETFs are heading toward their first year of net outflows since launching in 2024."
     },
     {
       "title": "Coinbase Security Breach",
-      "summary": "Coinbase confirmed an $87.5 million loss from a Christmas Day exploit caused by a Solana deposit processing flaw, though its security chief noted that customer funds remained unaffected."
+      "summary": "Coinbase confirmed that a Christmas Day exploit cost the company $87.5 million due to a vulnerability in its Solana deposit software. Security executives noted that customer funds were unaffected, while analytics revealed the attacker tested the method for months."
     },
     {
-      "title": "Post-Quantum Cryptography Developments",
-      "summary": "Following updated warnings from the NSA regarding elliptic curve cryptography like Bitcoin's, developers are moving closer to post-quantum upgrades, with the Waystone and Hashstone proposals aligning on basic approaches."
+      "title": "Post-Quantum Security Upgrades",
+      "summary": "Bitcoin developers are moving closer to a post-quantum upgrade through the Waystone compromise. This progress coincides with updated warnings from the NSA regarding elliptic curve cryptography."
     },
     {
-      "title": "Regulatory and ETF Trends",
-      "summary": "Global regulators continue to shape the sector, with South Korea blocking a major exchange acquisition, India reviewing its tax structures, and spot Bitcoin ETFs facing net outflows while Wall Street explores new tokenized assets."
+      "title": "Satoshi Nakamoto Holdings",
+      "summary": "Coinbase director Conor Grogan analyzed early mining activity and identified an additional 20,800 BTC that potentially belongs to Bitcoin creator Satoshi Nakamoto."
     }
   ],
   "analyst_direction": "mixed",
-  "analyst_summary": "Analysts and commentators presented a mixed outlook, balancing short-term relief rallies—such as Bitcoin's surge past $50,000 and specific forecasts for altcoins like ADA at $0.183 and XRP aiming for a return to $1.05 in 2027—against broader yearly declines, regulatory pressures, and macro headwinds.",
-  "updated": "2026-12-31T06:07:09.945762+00:00",
+  "analyst_summary": "Analysts and forecasters offer mixed expectations for various digital assets moving into 2027. Some commentators point to price targets such as a return to $1 for Gram and XRP reaching $1.05 based on market maker activity, while others highlight technical and volume hurdles for tokens like OKB and Cardano.",
+  "updated": "2026-12-31T14:22:48.178409+00:00",
   "sources": [
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
@@ -50,24 +68,6 @@
       "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
       "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
       "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
-      "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
-      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Bitcoin Magazine",
