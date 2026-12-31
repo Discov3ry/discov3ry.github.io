@@ -1,31 +1,37 @@
 {
   "main_topics": [
     {
-      "title": "Bitcoin Price Volatility and Yearly Performance",
-      "summary": "Bitcoin recently experienced a sudden late-day rally surging toward $50,000, even as it heads toward its worst yearly performance since 2022 amid Fed rate hike signals and cryptography fears."
+      "title": "Bitcoin Price and Market Movements",
+      "summary": "Bitcoin experienced volatility, briefly topping $51,000 amid short liquidations and later holding near $48,600 as it headed toward a difficult yearly finish influenced by Fed rate hike concerns and crypto cryptography fears."
     },
     {
-      "title": "Coinbase Christmas Day Exploit",
-      "summary": "Coinbase confirmed an $87.5 million loss from a Christmas Day exploit where an attacker leveraged a bug in Solana deposit software to make fake deposits, though customer funds were unaffected."
+      "title": "Coinbase Security Breach",
+      "summary": "Coinbase confirmed an $87.5 million loss from a Christmas Day exploit caused by a Solana deposit processing flaw, though its security chief noted that customer funds remained unaffected."
     },
     {
-      "title": "Post-Quantum Security Developments",
-      "summary": "Bitcoin developers moved closer to a post-quantum upgrade following a compromise between the Waystone and Hashstone proposals, matching recent NSA warnings regarding elliptic curve cryptography."
+      "title": "Post-Quantum Cryptography Developments",
+      "summary": "Following updated warnings from the NSA regarding elliptic curve cryptography like Bitcoin's, developers are moving closer to post-quantum upgrades, with the Waystone and Hashstone proposals aligning on basic approaches."
     },
     {
-      "title": "Regulatory and Market Trends for 2027",
-      "summary": "Reports highlighted shifting crypto regulations, institutional trends like tokenized financial assets, and potential Wall Street ties heading into 2027 across multiple jurisdictions."
+      "title": "Regulatory and ETF Trends",
+      "summary": "Global regulators continue to shape the sector, with South Korea blocking a major exchange acquisition, India reviewing its tax structures, and spot Bitcoin ETFs facing net outflows while Wall Street explores new tokenized assets."
     }
   ],
   "analyst_direction": "mixed",
-  "analyst_summary": "Analysts and market reports present a mixed outlook for the coming period, balancing near-term technical downside risks and poor yearly closes with specific multi-dollar forecasts. Sources note forecasts of $45,000 support levels alongside longer-term targets such as $85 for Solana, $1 for XRP, and $112 for OKB, depending on future market demand and institutional activity.",
-  "updated": "2026-12-30T23:42:18.170150+00:00",
+  "analyst_summary": "Analysts and commentators presented a mixed outlook, balancing short-term relief rallies—such as Bitcoin's surge past $50,000 and specific forecasts for altcoins like ADA at $0.183 and XRP aiming for a return to $1.05 in 2027—against broader yearly declines, regulatory pressures, and macro headwinds.",
+  "updated": "2026-12-31T06:07:09.945762+00:00",
   "sources": [
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Cointelegraph",
@@ -62,12 +68,6 @@
       "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
       "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
       "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
-      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Bitcoin Magazine",
