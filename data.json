@@ -1,26 +1,44 @@
 {
   "main_topics": [
     {
-      "title": "Bitcoin Price and Market Movement",
-      "summary": "Bitcoin experienced volatility, briefly topping $51,000 following a short liquidation and a late-day rally towards $50,000, despite heading for its worst year since 2022 amid December sell-offs and Fed rate hike concerns."
+      "title": "Bitcoin Price and ETF Outflows",
+      "summary": "Bitcoin experienced a turbulent end to 2026, falling over 43% for the year and heading toward its worst performance since 2022. Concurrently, U.S. spot Bitcoin ETFs faced their first annual net outflows, with investors pulling $7.3 billion, despite late-December relief rallies pushing prices back toward the $50,000 mark."
     },
     {
-      "title": "Post-Quantum Security Developments",
-      "summary": "Bitcoin developers are navigating post-quantum upgrade proposals like Waystone and Hashstone following updated warnings from the NSA regarding elliptic curves like Bitcoin's secp256k1 signatures."
+      "title": "Quantum Security and Developer Updates",
+      "summary": "Rising quantum-security fears heavily impacted the crypto market in December following NSA warnings regarding elliptic curves like Bitcoin's. Meanwhile, Bitcoin developers advanced toward a post-quantum upgrade through compromises on the Waystone proposal, though debates remain over whether to rely on secp256k1."
     },
     {
-      "title": "Coinbase Security and Legal Challenges",
-      "summary": "Coinbase confirmed an $87.5 million loss from a Christmas Day exploit involving a Solana deposit processing bug, while also facing potential legal challenges regarding its leveraged Bitcoin perpetuals business."
+      "title": "AI Shifts and Industry Impact",
+      "summary": "The broader crypto landscape saw significant pivots toward artificial intelligence, with Bitcoin miners and treasury firms selling billions in tokens to chase AI infrastructure and data centers. This trend contributed to the first annual decline in Bitcoin mining difficulty as AI reshaped the sector."
     },
     {
-      "title": "Global Regulation and ETF Outflows",
-      "summary": "US spot Bitcoin ETFs faced significant net outflows totaling billions in 2026, while international regulatory bodies like India's Parliamentary Finance Committee and South Korea's Fair Trade Commission evaluated crypto taxation and market competition rules."
+      "title": "Regulatory and Security Challenges",
+      "summary": "Regulatory pressures continued globally, as India's Parliamentary Finance Committee deemed the country unprepared for comprehensive crypto regulation and South Korea blocked a massive acquisition of Dunamu. Additionally, exchange security faced scrutiny following a Christmas exploit on Coinbase and a hack draining Bittensor wallets."
     }
   ],
   "analyst_direction": "mixed",
-  "analyst_summary": "Analysts and forecasters presented a mixed outlook for various digital assets moving into 2027. Some commentators outlined specific price targets and recovery scenarios, such as forecasts for OKB reaching $112, Cardano targeting $0.183, Gram eyeing a return to $1, Quant watching a $155 mark dependent on bank adoption, PUMP potentially gaining 35% to $0.0046, Solana looking at $85 based on DEX volume signals, and XRP aiming for a $1.05 recovery backed by market makers.",
-  "updated": "2027-01-01T06:41:56.142456+00:00",
+  "analyst_summary": "Analysts and experts quoted in the reports have a mixed outlook for 2027 following a brutal 2026 market downturn. While some hold cautious optimism that a recovery is possible—highlighted by specific altcoin price targets such as $85 for Solana, $1.05 for XRP, $0.183 for Cardano, and $155 for Quant—they emphasize that any broader comeback heavily depends on Federal Reserve policies, resolving quantum-security fears, and shifting banking payment models.",
+  "updated": "2027-01-01T19:46:11.459074+00:00",
   "sources": [
+    {
+      "source": "Cointelegraph",
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
@@ -50,24 +68,6 @@
       "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
       "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
       "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
-      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
-      "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
-      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
     },
     {
       "source": "Bitcoin Magazine",
