@@ -1,25 +1,25 @@
 {
   "main_topics": [
     {
-      "title": "Bitcoin Price and ETF Outflows",
-      "summary": "Bitcoin experienced a turbulent end to 2026, falling over 43% for the year and heading toward its worst performance since 2022. Concurrently, U.S. spot Bitcoin ETFs faced their first annual net outflows, with investors pulling $7.3 billion, despite late-December relief rallies pushing prices back toward the $50,000 mark."
+      "title": "Quantum Fears and Technical Upgrades",
+      "summary": "Bitcoin faced a December sell-off driven by NSA warnings regarding elliptic curves and post-quantum security concerns. Developers are advancing compromises like Waystone and Hashstone to prepare for post-quantum wallet upgrades."
     },
     {
-      "title": "Quantum Security and Developer Updates",
-      "summary": "Rising quantum-security fears heavily impacted the crypto market in December following NSA warnings regarding elliptic curves like Bitcoin's. Meanwhile, Bitcoin developers advanced toward a post-quantum upgrade through compromises on the Waystone proposal, though debates remain over whether to rely on secp256k1."
+      "title": "Market Performance and ETF Outflows",
+      "summary": "US spot Bitcoin ETFs experienced their first annual net outflows, losing $7.3 billion as Bitcoin's price dropped over 43% in 2026. Macroeconomic pressures, including rising interest rates and hawkish Fed minutes, weighed heavily on crypto assets."
     },
     {
-      "title": "AI Shifts and Industry Impact",
-      "summary": "The broader crypto landscape saw significant pivots toward artificial intelligence, with Bitcoin miners and treasury firms selling billions in tokens to chase AI infrastructure and data centers. This trend contributed to the first annual decline in Bitcoin mining difficulty as AI reshaped the sector."
+      "title": "AI Integration and Mining Industry Shifts",
+      "summary": "Bitcoin mining difficulty posted its first annual decline as treasury firms and miners pivoted toward AI and data centers. Meanwhile, long-term AI contracts threaten to make a hashrate recovery more challenging."
     },
     {
-      "title": "Regulatory and Security Challenges",
-      "summary": "Regulatory pressures continued globally, as India's Parliamentary Finance Committee deemed the country unprepared for comprehensive crypto regulation and South Korea blocked a massive acquisition of Dunamu. Additionally, exchange security faced scrutiny following a Christmas exploit on Coinbase and a hack draining Bittensor wallets."
+      "title": "Geopolitical and Security Events",
+      "summary": "Geopolitical tensions, including U.S. and Israel strikes on Iran, briefly pushed Bitcoin prices down to $47,000. Additionally, security incidents like a Solana deposit flaw cost Coinbase $87.5 million, though customer funds remained safe."
     }
   ],
   "analyst_direction": "mixed",
-  "analyst_summary": "Analysts and experts quoted in the reports have a mixed outlook for 2027 following a brutal 2026 market downturn. While some hold cautious optimism that a recovery is possible—highlighted by specific altcoin price targets such as $85 for Solana, $1.05 for XRP, $0.183 for Cardano, and $155 for Quant—they emphasize that any broader comeback heavily depends on Federal Reserve policies, resolving quantum-security fears, and shifting banking payment models.",
-  "updated": "2027-01-01T19:46:11.459074+00:00",
+  "analyst_summary": "Analysts and experts quoted in the reports have a mixed outlook for 2027 following a brutal 2026. While some point to potential recovery factors hinging on macroeconomic shifts like Federal Reserve policy and quantum fear resolution—alongside specific forecasts such as QNT targeting $155 and Solana aiming for $85—others emphasize the heavy ongoing hurdles of regulatory challenges and tech infrastructure shifts.",
+  "updated": "2027-01-02T05:57:33.982798+00:00",
   "sources": [
     {
       "source": "Cointelegraph",
@@ -71,6 +71,12 @@
     },
     {
       "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+      "summary": "Bitcoin Magazine\n\nBitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran\nThe bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel.\nThis post Bitcoin Price Falls to $47,000 After U.S. and Israel Str",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran"
+    },
+    {
+      "source": "Bitcoin Magazine",
       "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
       "summary": "Bitcoin Magazine\n\nBitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally\nThe bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower.\nThis post Bitcoin Price Roars Toward $50,000 i",
       "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
@@ -86,12 +92,6 @@
       "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
       "summary": "Bitcoin Magazine\n\nNSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin&#8217;s\nThe NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures.",
       "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
-      "summary": "Bitcoin Magazine\n\nCoinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing\nCoinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025.\nTh",
-      "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss"
     }
   ]
 }
